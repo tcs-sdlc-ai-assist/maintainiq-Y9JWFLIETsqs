@@ -1,0 +1,35 @@
+# Environment
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Node
+node_modules/
+dist/
+coverage/
+
+# Java / Gradle
+build/
+.gradle/
+*.class
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+
+# Python (if any tooling)
+__pycache__/
+.pytest_cache/
+
+# Docker
+docker-compose.override.yml
